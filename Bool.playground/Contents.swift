@@ -1,6 +1,3 @@
-import UIKit
-
-
 // Bool :  true or false return values.
 
 // if - else used in buildings.
