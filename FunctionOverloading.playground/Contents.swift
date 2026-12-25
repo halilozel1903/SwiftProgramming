@@ -1,5 +1,3 @@
-import UIKit
-
 /*
  
  By definition, the process of creating two or more than two functions with

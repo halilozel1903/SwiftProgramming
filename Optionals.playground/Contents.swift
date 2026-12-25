@@ -1,5 +1,3 @@
-import UIKit
-
 /*
  
  You use optionals in situations where a value may be absent.
@@ -8,8 +6,14 @@ import UIKit
  
  */
 
-var str : String? = "Swift" // optional - first value
+let str : String? = "Swift" // optional - first value
 
-print(str) // optional value
-print(str!) // optional value - unwrapping
-print(str as Any) // optional value
+print(str as Any) // Optional("Swift")
+print(str!) // Swift - force unwrapping, crashes when the value is nil
+
+if let str { // safe unwrapping
+    print(str)
+}
+
+let empty : String? = nil
+print(empty ?? "No value") // default value

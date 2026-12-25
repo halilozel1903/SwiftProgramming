@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    container: swift:6.4
+    steps:
+      - uses: actions/checkout@v7
+      - name: Compile and run every playground
+        shell: bash
+        run: |
+          for file in *.playground/Contents.swift; do
+            echo "== $file"
+            swiftc -o /tmp/example "$file"
+            /tmp/example
+          done
