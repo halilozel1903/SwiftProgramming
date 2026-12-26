@@ -13,6 +13,8 @@ Xcode playgrounds that explain the basics of the Swift programming language.
 | [FunctionOverloading](FunctionOverloading.playground/Contents.swift) | Same name, different number of parameters |
 | [Polymorphism](Polymorphism.playground/Contents.swift) | Same name, different parameter types |
 
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of swift Optionals.playground/Contents.swift">
+
 ## Run
 
 Open a `.playground` folder in Xcode, or run a file from the terminal:
